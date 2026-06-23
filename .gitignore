@@ -1,0 +1,22 @@
+# Virtuele omgeving negeren
+.venv/
+venv/
+env/
+
+# Tijdelijke Python bestanden negeren
+__pycache__/
+*.pyc
+
+# Besturingssysteem rommel negeren
+.DS_Store
+Thumbs.db
+
+# IDE bestanden negeren
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# SQLite database
+*.db
